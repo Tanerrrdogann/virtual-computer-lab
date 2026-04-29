@@ -2,7 +2,7 @@
 
 An educational virtual computer and operating system simulator for visualizing bytecode loading, byte-addressable memory, CPU execution, process scheduling, system calls, interrupts, and memory-mapped I/O.
 
-## Projeyi Yapanlar
+## Contributors
 
 - Ismail Taner Erdogan
 - Nisa Goksen
