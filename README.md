@@ -2,6 +2,11 @@
 
 An educational virtual computer and operating system simulator for visualizing bytecode loading, byte-addressable memory, CPU execution, process scheduling, system calls, interrupts, and memory-mapped I/O.
 
+## Projeyi Yapanlar
+
+- Ismail Taner Erdogan
+- Nisa Goksen
+
 ## Overview
 
 `NT_os` includes a custom `.ntbin` executable format, byte-addressable virtual memory, a loader, a fetch-decode-execute CPU, a small source language compiler, process control blocks, scheduling, syscalls, heap allocation, timer ticks, memory-mapped I/O devices, a disassembler, a debug shell, and a desktop UI for trying the VM without memorizing commands.
