@@ -22,6 +22,6 @@ print add(x, y);
 
 The program should print `42`; the final `R0` value should also be `42`.
 
-The default demo now runs through `NT_os` process creation and scheduling, not just raw CPU execution.
+The default demo runs through `NT_os` process creation, scheduling, loading, and CPU execution.
 
 On a desktop machine, `mvn exec:java` opens the UI. Use `mvn exec:java -Dexec.args=--cli` for the terminal-only demo.

@@ -2,9 +2,9 @@
 
 An educational virtual computer and operating system simulator for visualizing bytecode loading, byte-addressable memory, CPU execution, process scheduling, system calls, interrupts, and memory-mapped I/O.
 
-## Status
+## Overview
 
-The core platform is implemented: `NT_os` has a custom `.ntbin` binary format, byte-addressable virtual memory, a loader, a fetch-decode-execute CPU, a small source language compiler, process control blocks, scheduling, syscalls, heap allocation, timer ticks, MMIO devices, a disassembler, a debug shell, and a desktop UI for trying it without memorizing commands.
+`NT_os` includes a custom `.ntbin` executable format, byte-addressable virtual memory, a loader, a fetch-decode-execute CPU, a small source language compiler, process control blocks, scheduling, syscalls, heap allocation, timer ticks, memory-mapped I/O devices, a disassembler, a debug shell, and a desktop UI for trying the VM without memorizing commands.
 
 ## Screenshots
 
@@ -26,7 +26,7 @@ Project screenshots are kept in [`docs/screenshots`](docs/screenshots).
 | --- |
 | ![NT_os disassembler](docs/screenshots/disassembler.png) |
 
-## Current Architecture
+## Architecture
 
 - OS name: `NT_os`
 - Executable format: `.ntbin`
@@ -46,7 +46,7 @@ Project screenshots are kept in [`docs/screenshots`](docs/screenshots).
 0xFF00 - 0xFFFF  MMIO
 ```
 
-## `.ntbin` Format
+## Executable Format
 
 The binary file starts with a 20-byte header:
 
@@ -84,7 +84,7 @@ On a machine with a desktop display, that command opens the NT_os desktop UI.
 
 The desktop includes:
 
-- a black VM desktop
+- NT_os desktop workspace
 - Terminal icon/window
 - File Manager icon/window
 - Code Editor with a Compile + Run button and its own compiler output panel
@@ -97,7 +97,7 @@ The desktop includes:
 - bottom dock/taskbar with pinned apps and open windows
 - protected terminal prompt: `taner@nt-os:~$`
 
-The terminal behaves like a real prompt: the prompt prefix is printed automatically, protected from deletion, and command entry stays on the active input line. File Manager and Code Editor no longer auto-send actions into the terminal; terminal output is user-controlled.
+The terminal behaves like a real prompt: the prompt prefix is printed automatically, protected from deletion, and command entry stays on the active input line.
 
 Run the terminal demo explicitly:
 
@@ -125,7 +125,7 @@ Force the GUI:
 mvn exec:java -Dexec.args=--gui
 ```
 
-Current demo program compiles this language shape:
+The demo program compiles this language shape:
 
 ```text
 function add(a, b) {
@@ -166,5 +166,3 @@ trace on
 devices
 interrupt
 ```
-
-The project keeps the executable extension as `.ntbin`, not `.vcbin`.
