@@ -6,6 +6,10 @@ An educational virtual computer and operating system simulator for visualizing b
 
 The core platform is implemented: `NT_os` has a custom `.ntbin` binary format, byte-addressable virtual memory, a loader, a fetch-decode-execute CPU, a small source language compiler, process control blocks, scheduling, syscalls, heap allocation, timer ticks, MMIO devices, a disassembler, a debug shell, and a desktop UI for trying it without memorizing commands.
 
+## Screenshots
+
+Project screenshots are kept in [`docs/screenshots`](docs/screenshots). The folder is ready for desktop, terminal, file manager, code studio, text viewer, system monitor, and disassembler captures.
+
 ## Current Architecture
 
 - OS name: `NT_os`
