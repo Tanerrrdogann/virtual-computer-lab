@@ -1,13 +1,13 @@
-# Screenshots
+# NT_os Screenshots
 
-Put NT_os desktop screenshots in this folder.
+This folder contains screenshots for the NT_os desktop UI.
 
-Recommended names:
+## Files
 
 - `desktop.png`
 - `terminal.png`
 - `files.png`
 - `code-studio.png`
-- `text-viewer.png`
+- `text-editor.png`
 - `system-monitor.png`
 - `disassembler.png`

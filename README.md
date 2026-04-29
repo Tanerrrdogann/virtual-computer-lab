@@ -8,7 +8,23 @@ The core platform is implemented: `NT_os` has a custom `.ntbin` binary format, b
 
 ## Screenshots
 
-Project screenshots are kept in [`docs/screenshots`](docs/screenshots). The folder is ready for desktop, terminal, file manager, code studio, text viewer, system monitor, and disassembler captures.
+Project screenshots are kept in [`docs/screenshots`](docs/screenshots).
+
+| Desktop | Terminal |
+| --- | --- |
+| ![NT_os desktop](docs/screenshots/desktop.png) | ![NT_os terminal](docs/screenshots/terminal.png) |
+
+| Files | Code Studio |
+| --- | --- |
+| ![NT_os file manager](docs/screenshots/files.png) | ![NT_os code studio](docs/screenshots/code-studio.png) |
+
+| Text Editor | System Monitor |
+| --- | --- |
+| ![NT_os text editor](docs/screenshots/text-editor.png) | ![NT_os system monitor](docs/screenshots/system-monitor.png) |
+
+| Disassembler |
+| --- |
+| ![NT_os disassembler](docs/screenshots/disassembler.png) |
 
 ## Current Architecture
 
